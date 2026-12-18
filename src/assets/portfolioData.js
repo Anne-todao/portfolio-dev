@@ -123,3 +123,18 @@ export const EDUCATION_TIMELINE = [
     highlight: false,
   },
 ];
+
+export const PROJECTS_LIST = [
+  {
+    id: "clinaf",
+    name: "CLINAF",
+    category: "Aplicação de saúde",
+    status: "Projeto acadêmico",
+    description:
+      "Aplicação voltada à área da saúde, com foco na apresentação de serviços e funcionalidades relacionadas ao atendimento clínico.",
+    note:
+      "Projeto demonstrativo, sem integração com pagamentos reais ou confirmação efetiva de agendamentos.",
+    technologies: ["React", "JavaScript", "Supabase", "Mobile"],
+    url: "https://clinaf.vercel.app/",
+  },
+];

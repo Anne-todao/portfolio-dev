@@ -46,7 +46,7 @@ export default function Education() {
           transition={{ duration: 0.6 }}
           className="section-header"
         >
-          <span className="section-eyebrow">03 // Trajetória</span>
+          <span className="section-eyebrow">04 // Trajetória</span>
           <h2 className="section-title">
             Formação <span className="animated-gradient-text">Acadêmica</span>
           </h2>

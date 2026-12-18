@@ -25,7 +25,7 @@ export default function Contact() {
           transition={{ duration: 0.6 }}
           className="section-header"
         >
-          <span className="section-eyebrow">04 // Conexão</span>
+          <span className="section-eyebrow">05 // Conexão</span>
           <h2 className="section-title">
             Vamos <span className="animated-gradient-text">Conversar?</span>
           </h2>
